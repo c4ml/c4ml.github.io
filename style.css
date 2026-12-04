@@ -84,6 +84,7 @@ header {
 .hero-meta {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 2rem;
   font-weight: 500;
   color: #374151;
@@ -110,6 +111,7 @@ nav {
 .nav-links {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 2rem;
   list-style: none;
 }
@@ -143,6 +145,79 @@ section:nth-child(even) {
 
 p {
   margin-bottom: 1rem;
+}
+
+.section-content ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-content li {
+  margin-bottom: 0.5rem;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--light-text);
+}
+
+/* Info Cards & Dates */
+.info-card {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.info-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.info-card ul {
+  margin-bottom: 0;
+}
+
+.info-card li:last-child {
+  margin-bottom: 0;
+}
+
+.dates-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.date-item {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.date-label {
+  font-weight: 600;
+  color: #111827;
+}
+
+.date-value {
+  background-color: #eff6ff;
+  color: var(--primary-color);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Program Schedule */
@@ -279,6 +354,8 @@ footer a:hover {
   .hero-meta { flex-direction: column; gap: 0.5rem; }
   .nav-links { gap: 1rem; font-size: 0.9rem; }
   .session-header { flex-direction: column; }
+  .date-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .date-value { white-space: normal; }
 }
 
 /* Dropdown Styles */
